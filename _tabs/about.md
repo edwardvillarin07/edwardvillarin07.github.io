@@ -2,13 +2,13 @@
 title: About
 icon: fas fa-info-circle
 order: 1
-description: Edward Villarin is the owner and engineer at Doers Minds, a cybersecurity company helping businesses find and fix security risk.
+description: Edward Villarin is a software engineer with a background in cybersecurity.
 ---
 
 <div class="owner-profile">
-  <img class="owner-photo" src="{{ '/assets/img/edward-villarin.png' | relative_url }}" alt="Portrait of Edward Villarin, Owner and Engineer at Doers Minds">
+  <img class="owner-photo" src="{{ '/assets/img/edward-villarin.png' | relative_url }}" alt="Portrait of Edward Villarin, Software Engineer">
   <h2 class="owner-name">Edward Villarin</h2>
-  <p class="owner-role">Owner &amp; Engineer</p>
+  <p class="owner-role">Software Engineer</p>
   <p class="owner-company">Doers Minds</p>
 </div>
 
